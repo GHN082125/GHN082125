@@ -65,7 +65,8 @@ Feel free to connect with me through the following platforms.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ghuy-nguyen/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" width="42" height="42"></a>&nbsp;&nbsp;
-  <a href="https://x.com/GHN082125"><img src="https://skillicons.dev/icons?i=twitter" alt="X" title="X (Twitter)" width="42" height="42"></a>
+  <a href="https://x.com/GHN082125"><img src="https://skillicons.dev/icons?i=twitter" alt="X" title="X (Twitter)" width="42" height="42"></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/ghn082125/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" title="Instagram" width="42" height="42"></a>
 </p>
 
 *Thank you for visiting my profile.*
